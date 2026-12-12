@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    >
+    <group >
+        <item
+            android:id="@+id/cal_standard"
+            android:title="Standard"
+            android:icon="@drawable/baseline_calculate_24"
+            app:showAsAction="never"
+            />
+        <item
+            android:id="@+id/calc_scient"
+            android:title="Scientifique"
+            app:showAsAction="never"
+            android:icon="@drawable/twotone_functions_24"
+            />
+        <item
+
+            android:id="@+id/clc_graphique"
+            android:title="Graphique"
+            app:showAsAction="never"
+            android:icon="@drawable/baseline_show_chart_24"
+            />
+    </group>
+</menu>
